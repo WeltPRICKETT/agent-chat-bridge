@@ -1,0 +1,6 @@
+interface:
+  display_name: "三端对话上下文直读 (Agent Chat Bridge)"
+  short_description: "复制裸对话 ID 或链接，让 AGY、Codex 与 Cursor 直接互读本地会话与工具调用轨迹"
+  default_prompt: "读取以下跨端会话上下文与工具调用轨迹，并按我的要求继续分析或推进："
+policy:
+  allow_implicit_invocation: true
